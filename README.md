@@ -1,24 +1,34 @@
-# Healthcare Operations Analytics
+# Healthcare Operations & Patient Analytics
 
-Portfolio analysis of healthcare operations using Python, SQL and Power BI.
+Portfolio project using Python, SQL and Power BI.
 
-## Deliverables
-- Jupyter notebook for synthetic data generation, cleaning, KPI analysis and visualization
-- SQL query examples in sql/
-- Power BI dashboard specification in powerbi/dashboard_spec.md
-- Business recommendations and validation checklist in docs/
+## Files
+- `data/healthcare_visits.csv` — 650-row synthetic dataset
+- `notebooks/02_domain_analysis.ipynb` — domain-specific data quality checks, KPI analysis and visualizations
+- `sql/domain_analysis.sql` — domain-specific SQL examples
+- `powerbi/domain_dashboard_spec.md` — report pages and DAX measure suggestions
+- `docs/domain_recommendations.md` — business hypotheses and responsible-use notes
 
-## KPIs
-visit volume, no-show rate, average waiting time and length of stay
+## Key metrics
+Visit volume, no-show rate, average wait time, length of stay and department workload.
 
-## Run locally
-Install dependencies with pip install -r requirements.txt, launch Jupyter Lab, and run notebooks/01_analysis.ipynb. The notebook exports data/processed/analysis_dataset.csv.
+## Run the notebook
+From the repository root:
+```bash
+pip install -r requirements.txt
+cd notebooks
+jupyter lab
+```
+Open `02_domain_analysis.ipynb` and run all cells. The notebook reads the dataset from `../data/` and exports cleaned tables to `../data/processed/`.
 
 ## Data notice
-The notebook uses synthetic demonstration data only. Results are illustrative, not findings about a real organization or population. Validate all metrics before making decisions.
+Synthetic demonstration data only. It does not represent real people, customers, employees, transactions or patients. Results are illustrative and must not be presented as real-world findings.
+
+## Business interpretation
+Review no-show patterns and scheduling lead time before changing reminders. Examine staffing where wait times remain high. Synthetic operational examples are not clinical evidence and must not guide patient care.
 
 ## Power BI
-Follow the dashboard specification and create the native PBIX file in Power BI Desktop. PBIX binaries are not generated automatically by this repository.
+Follow `powerbi/domain_dashboard_spec.md`, reconcile measures against Python and SQL, and save a native PBIX file using Power BI Desktop. PBIX files are not generated automatically here.
 
 ## Author
 Chitrang
