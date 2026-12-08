@@ -32,3 +32,23 @@ Follow `powerbi/domain_dashboard_spec.md`, reconcile measures against Python and
 
 ## Author
 Chitrang
+
+## Measured findings (synthetic dataset)
+
+The notebook was executed successfully against the included synthetic dataset (650 healthcare visit records). Figures below are calculated from the committed CSV and are for portfolio demonstration only.
+
+- **Visits in sample:** 650.
+- **No-show visits:** 134.
+- **No-show rate:** 20.6%.
+- **Average waiting time:** 49.1 minutes.
+- **Average length of stay:** 6.0 hours.
+- **Department with highest average wait:** Dermatology, 55.2 minutes (136 visits).
+- **Department with lowest average wait:** Pediatrics, 46.1 minutes (144 visits).
+
+**Interpretation:** Dermatology has the highest average waiting time in this sample. Review appointment scheduling, arrival patterns and case mix before inferring operational causes.
+
+> Data is synthetic and contains no real patient information. Do not use these results to make clinical decisions.
+
+## Power BI report status
+
+The report layout and DAX measures are specified in [powerbi/domain_dashboard_spec.md](powerbi/domain_dashboard_spec.md). A genuine Power BI Desktop report (.pbix) and screenshots have not yet been added.
