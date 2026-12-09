@@ -3,7 +3,9 @@
 Portfolio project using Python, SQL, Power BI — plus a **live web dashboard** for demos.
 
 ## Live dashboard
-Deploy the `web/` Vite app on Vercel (Root Directory can be repo root; `vercel.json` builds `web/`).
+**Live:** https://healthcare-data-analysis-liart.vercel.app
+
+Deploy the `web/` Vite app on Vercel (import the `web` Vite project, or use root `vercel.json`).
 
 ```bash
 cd web
