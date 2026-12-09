@@ -1,13 +1,24 @@
 # Healthcare Operations & Patient Analytics
 
-Portfolio project using Python, SQL and Power BI.
+Portfolio project using Python, SQL, Power BI — plus a **live web dashboard** for demos.
+
+## Live dashboard
+Deploy the `web/` Vite app on Vercel (Root Directory can be repo root; `vercel.json` builds `web/`).
+
+```bash
+cd web
+npm install
+npm run dev
+```
 
 ## Files
+- `web/` — live React dashboard (Recharts) for visit / no-show / wait KPIs
 - `data/healthcare_visits.csv` — 650-row synthetic dataset
 - `notebooks/02_domain_analysis.ipynb` — domain-specific data quality checks, KPI analysis and visualizations
 - `sql/domain_analysis.sql` — domain-specific SQL examples
 - `powerbi/domain_dashboard_spec.md` — report pages and DAX measure suggestions
 - `docs/domain_recommendations.md` — business hypotheses and responsible-use notes
+
 
 ## Key metrics
 Visit volume, no-show rate, average wait time, length of stay and department workload.
